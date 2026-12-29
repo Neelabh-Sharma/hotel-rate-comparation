@@ -30,17 +30,22 @@
     "express": "^5.1.0",
     "lucide-react": "^0.545.0",
     "react": "^19.2.0",
+    "react-day-picker": "9.11.1",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@fontsource-variable/dm-sans": "^5.2.8",
     "@fontsource-variable/lora": "^5.3.1",
     "@temporalio/testing": "1.28.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
     "@types/express": "^5.0.3",
+    "@types/jsdom": "^21.1.7",
     "@types/node": "^22.18.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "concurrently": "^9.2.1",
+    "jsdom": "^26.1.0",
     "tsx": "^4.20.6",
     "typescript": "~5.9.3",
     "vite": "^7.1.9"
